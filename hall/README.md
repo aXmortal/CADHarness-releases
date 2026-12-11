@@ -23,8 +23,15 @@ market/hall/
 # 3) 审核（可选）
 .\.venv\Scripts\python.exe tools\cadh.py hall review repair-quilt@0.1.0 --by lead --note "结构/权限检查通过"
 
-# 4) 提交并推 GitHub（CI/发行包会把 market/hall 带进安装目录）
+# 4) 提交源码仓（发行包快照）+ 同步到公开资产仓（在线渠道）
 git add market/hall && git commit -m "hall: publish repair-quilt 0.1.0" && git push
+powershell -ExecutionPolicy Bypass -File tools\hall_sync_github.ps1
+```
+
+在线渠道地址（客户端默认）：
+
+```text
+https://raw.githubusercontent.com/aXmortal/CADHarness-releases/main/hall/index.json
 ```
 
 ## 客户端怎么读到它
