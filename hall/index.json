@@ -1,0 +1,76 @@
+{
+  "format": "cadh-market/1",
+  "updatedAt": "2026-12-11T21:50:10+08:00",
+  "categories": [
+    {
+      "id": "modeling",
+      "title": "建模"
+    },
+    {
+      "id": "repair",
+      "title": "修复"
+    },
+    {
+      "id": "drawing",
+      "title": "出图"
+    },
+    {
+      "id": "step",
+      "title": "STEP"
+    },
+    {
+      "id": "ui",
+      "title": "界面"
+    },
+    {
+      "id": "other",
+      "title": "其他"
+    }
+  ],
+  "items": [
+    {
+      "id": "repair-quilt",
+      "type": "skill",
+      "title": "破面修复",
+      "description": "诊断导入面组 → 导出 STEP → 几何引擎修复 → 导回新零件 → 读回校验；失败时按自由边/开口给下一步。",
+      "author": "CADHarness",
+      "category": "repair",
+      "tags": [],
+      "trust": "reviewed",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "artifact": "skills/repair-quilt-0.1.0.zip",
+          "sha256": "409aba3f9f2cd5c42f627c4d7a0d668e05cd3f306839559c4962ade6c6ecee38",
+          "size": 2330,
+          "engines": {
+            "dsh": "0.2.3-alpha.3"
+          },
+          "publishedAt": "2026-12-11T21:50:10+08:00"
+        }
+      ]
+    },
+    {
+      "id": "concept-explore",
+      "type": "skill",
+      "title": "概念方案探索",
+      "description": "需求/参数 → 2–5 个 Design IR 方案（含理由与取舍）→ 报告；几何由引擎执行，不硬套零件族。",
+      "author": "CADHarness",
+      "category": "other",
+      "tags": [],
+      "trust": "reviewed",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "artifact": "skills/concept-explore-0.1.0.zip",
+          "sha256": "c87e7c307efe5cb668053c5bb8f37a8ef34ff4bbfdb0ab17304e15b96b01da1d",
+          "size": 2894,
+          "engines": {
+            "dsh": "0.2.3-alpha.3"
+          },
+          "publishedAt": "2026-12-11T21:50:10+08:00"
+        }
+      ]
+    }
+  ]
+}
