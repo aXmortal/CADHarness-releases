@@ -1,6 +1,6 @@
 {
   "format": "cadh-market/1",
-  "updatedAt": "2026-12-12T12:25:46+08:00",
+  "updatedAt": "2026-12-12T13:47:27+08:00",
   "categories": [
     {
       "id": "modeling",
@@ -76,12 +76,22 @@
       "id": "@cadharness/bundle-plugin-studio",
       "type": "bundle",
       "title": "插件工坊",
-      "description": "插件工坊：自包含的官方可选插件（host 工具 + 侧栏「工坊」页 + 5 类模板）",
+      "description": "插件工坊（官方可选、独立发布）：host 工具 + 侧栏「工坊」页 + 5 类模板；不随安装包预置",
       "author": "CADHarness",
       "category": "ui",
       "tags": [],
       "trust": "reviewed",
       "versions": [
+        {
+          "version": "0.3.3",
+          "artifact": "bundles/cadharness-bundle-plugin-studio-0.3.3.zip",
+          "sha256": "c95b4e56afe0edd953f8a3d572f878f762cadbfca383ce10a830608493429588",
+          "size": 19944,
+          "engines": {
+            "dsh": "0.2.3-alpha.3"
+          },
+          "publishedAt": "2026-12-12T13:47:27+08:00"
+        },
         {
           "version": "0.3.2",
           "artifact": "bundles/cadharness-bundle-plugin-studio-0.3.2.zip",
